@@ -105,7 +105,7 @@ ros_ws/src/
 
 ## Related Work
 
-This work is a fork of [Action_contextualisation](https://github.com/epfl-lasa/Action_contextualisation) from Sthithpragya Gupta (LASA EPFL) who's work focused on table clearing using LLMs (Gupta & al. "Action Contextualization: Adaptive Task Planning and Action Tuning using Large Language Models", in IEEE Robotics and Automation Letters, 2024), in this work extended to construction tasks.
+This work was a fork of [Action_contextualisation](https://github.com/epfl-lasa/Action_contextualisation) from Sthithpragya Gupta (LASA EPFL) who's work focused on table clearing using LLMs (Gupta & al. "Action Contextualization: Adaptive Task Planning and Action Tuning using Large Language Models", in IEEE Robotics and Automation Letters, 2024), in this work extended to construction tasks.
 
 ## Author
 
