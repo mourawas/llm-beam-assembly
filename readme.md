@@ -1,6 +1,6 @@
 # Beam Assembly with LLM Robot Control
 
-Transparent LLM-based planning framework for robotic beam assembly. Achieves 85% success rate on L-shape and U-shape assembly tasks through iterative refinement in simulation.
+Transparent LLM-based planning framework for robotic beam assembly, using ROS & Mujoco. Achieves 85% success rate on L-shape and U-shape assembly tasks through iterative refinement in simulation.
 
 ## System Overview
 
